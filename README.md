@@ -8,7 +8,7 @@ Studying at Folkuniversitetet Göteborg (remote) and actively seeking an interns
 
 
 ## Skills & Technologies
-- **Frontend:** HTML, CSS, JavaScript, React, Next.js, Motion  
+- **Frontend:** HTML, CSS, JavaScript, React, Next.js, Motion, TailwindCSS
 - **Backend:** Node.js, Express, MongoDB, AWS  
 - **Design & UX:** Figma, responsive design, UI/UX principles  
 - **Tools:** Git, GitHub, VS Code  
